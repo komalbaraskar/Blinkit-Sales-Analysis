@@ -38,6 +38,21 @@ The objective is to generate actionable business insights using Python-based dat
 9. Business insights
 10. Recommendations
 
+## Visualizations
+
+### 1. Sales by Category
+![Sales by Category](visualizations/sales_by_category.png)
+
+### 2. Sales by Outlet Type
+![Sales by Outlet Type](visualizations/sales_by_outlet_type.png)
+
+### 3. Sales by Location
+![Sales by Location](visualizations/sales_by_location.png)
+
+### 4. Correlation Heatmap
+![Correlation Heatmap](visualizations/correlation_heatmap.png)
+
+
 ## Key Findings
 
 - Total recorded sales: Approximately 1.20 million.

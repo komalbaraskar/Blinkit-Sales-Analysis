@@ -1,6 +1,3 @@
-# Dataset - do not upload
-data/*.xlsx
-
 # Python
 __pycache__/
 *.pyc
