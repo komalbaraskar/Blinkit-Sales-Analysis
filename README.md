@@ -116,7 +116,7 @@ Based on these findings, the following recommendations can be considered:
 Blinkit-Sales-Analysis/
 │
 ├── data/
-│   └── BlinkIT Grocery Data.xlsx
+│   ├── BlinkIT Grocery Data.xlsx
 │   └── blinkit_cleaned.csv
 │
 ├── notebooks/
