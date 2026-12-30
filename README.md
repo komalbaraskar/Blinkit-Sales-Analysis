@@ -116,6 +116,7 @@ Based on these findings, the following recommendations can be considered:
 Blinkit-Sales-Analysis/
 │
 ├── data/
+│   └── BlinkIT Grocery Data.xlsx
 │   └── blinkit_cleaned.csv
 │
 ├── notebooks/
@@ -158,32 +159,22 @@ cd Blinkit-Sales-Analysis
 pip install -r requirements.txt
 ```
 
+
 ### Step 4: Set Up the Dataset
+The original BlinkIT Grocery Sales Excel dataset is included in the data/ folder.
 
-The original Excel dataset is not included in this repository.
+- Original dataset: `BlinkIT Grocery Data.xlsx`
+- Cleaned dataset: `blinkit_cleaned.csv`
 
-To run the notebook from the beginning:
-
-1. Obtain the BlinkIT Grocery Sales Excel dataset from an authorized source.
-2. Place the file inside the `data/` folder.
-3. Keep the filename as `BlinkIT Grocery Data.xlsx`.
-
-Run all cells in sequence. Make sure the Excel dataset is available in the data/ folder with the filename BlinkIT Grocery Data.xlsx.
-
+No additional dataset download is required.
 
 ### Step 5: Open Jupyter Notebook
 
-```bash
-jupyter notebook
-```
+1. Open notebooks/Blinkit_Sales_Analysis.ipynb.
+2. Make sure all required libraries are installed.
+3. Run all cells in sequence.
 
-Open the following notebook:
-
-```text
-notebooks/Blinkit_Sales_Analysis.ipynb
-```
-
-Run the notebook cells in sequence.
+The notebook generates visualizations and analysis reports in their respective folders.
 
 ## Conclusion
 
